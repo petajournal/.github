@@ -1,3 +1,3 @@
 # PetaJournal
 
-An open, headless note-taking system centered on an outliner.
+A headless, offline-first outliner on top of local Markdown files.
